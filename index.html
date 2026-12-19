@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEYITA | Platillos de fiesta</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+    <img src="logo.jpeg" alt="Logo de Meyita">
+</div>
+    <nav>
+        <a href="#menu">Menú</a>
+        <a href="#especiales">Especiales</a>
+        <a href="#pedido">Mi pedido</a>
+    </nav>
+</header>
+
+<section class="presentacion">
+    <p>EL SABOR DE TUS CELEBRACIONES</p>
+    <h1>Platillos para compartir</h1>
+    <span>Preparamos algo delicioso para tus momentos especiales.</span>
+</section>
+
+<main id="menu">
+
+    <section class="titulo">
+        <h2>Nuestras guarniciones</h2>
+        <p>Elige tus favoritas y arma tu paquete.</p>
+    </section>
+
+    <section class="paquetes">
+        <h3>Selecciona tu paquete</h3>
+
+        <select id="paquete">
+            <option value="1" data-price="45">1 guarnición - $45</option>
+            <option value="2" data-price="70">2 guarniciones - $70</option>
+            <option value="4" data-price="120">4 guarniciones - $120</option>
+        </select>
+
+        <p id="mensaje">Selecciona tus guarniciones favoritas.</p>
+    </section>
+
+    <section class="productos">
+
+        <article class="tarjeta">
+            <img src="imagenes/espagueti.jpg" alt="Espagueti">
+            <div class="informacion">
+                <h3>Espagueti verde</h3>
+                <p>Deliciosa preparación para tus eventos.</p>
+                <label>
+                    <input type="checkbox" class="platillo"
+                    value="Espagueti">
+                    Elegir guarnición
+                </label>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="imagenes/arroz.jpg" alt="Arroz rojo">
+            <div class="informacion">
+                <h3>Arroz rojo</h3>
+                <p>Una opción tradicional para acompañar.</p>
+                <label>
+                    <input type="checkbox" class="platillo"
+                    value="Arroz rojo">
+                    Elegir guarnición
+                </label>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="imagenes/ensalada.jpg" alt="Ensalada">
+            <div class="informacion">
+                <h3>Ensalada de papa</h3>
+                <p>Una guarnición deliciosa y especial.</p>
+                <label>
+                    <input type="checkbox" class="platillo"
+                    value="Ensalada de papa">
+                    Elegir guarnición
+                </label>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="imagenes/coditos.jpg" alt="Ensalada de coditos">
+            <div class="informacion">
+                <h3>Ensalada de coditos</h3>
+                <p>Ideal para acompañar tus celebraciones.</p>
+                <label>
+                    <input type="checkbox" class="platillo"
+                    value="Ensalada de coditos">
+                    Elegir guarnición
+                </label>
+            </div>
+        </article>
+
+    </section>
+
+    <section id="especiales" class="especiales">
+        <h2>Pedidos especiales</h2>
+        <p>También preparamos productos por encargo.</p>
+
+        <div class="especiales-lista">
+            <div>
+                <h3>Sandwichón</h3>
+                <p>Disponible bajo pedido.</p>
+            </div>
+            <div>
+                <h3>Sopa fría</h3>
+                <p>Disponible bajo pedido.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pedido" class="resumen">
+        <h2>Mi pedido</h2>
+        <p id="seleccionados">No has seleccionado guarniciones.</p>
+        <h3 id="total">Total: $45.00</h3>
+
+        <button id="whatsapp">
+            Realizar pedido por WhatsApp
+        </button>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 MEYITA | Platillos de fiesta</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+

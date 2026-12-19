@@ -1,0 +1,262 @@
+:root {
+    color-scheme: light;
+    --color-fondo: #fffaf5;
+    --color-principal: #7d332c;
+    --color-acento: #d29a56;
+    --color-texto: #342b27;
+    --color-suave: #f3e8dc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    align-items: center;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(52, 43, 39, 0.08);
+    display: flex;
+    justify-content: space-between;
+    padding: 12px max(5%, calc((100% - 1100px) / 2));
+}
+
+.logo img {
+    display: block;
+    height: 64px;
+    object-fit: contain;
+    width: 100px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    color: var(--color-principal);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--color-acento);
+}
+
+.presentacion {
+    background: var(--color-principal);
+    color: #fff;
+    padding: 76px 20px;
+    text-align: center;
+}
+
+.presentacion .subtitulo {
+    color: #f2c98e;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.presentacion h1 {
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.15;
+    margin: 12px 0;
+}
+
+.presentacion p:last-child {
+    margin: 0 auto;
+    max-width: 560px;
+}
+
+main,
+.especiales,
+.resumen {
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 48px 24px;
+}
+
+.titulo,
+.paquetes {
+    text-align: center;
+}
+
+h2,
+h3 {
+    line-height: 1.25;
+}
+
+.titulo h2,
+.especiales h2,
+.resumen h2 {
+    color: var(--color-principal);
+    font-size: 2rem;
+    margin: 0 0 8px;
+}
+
+.paquetes {
+    background: var(--color-suave);
+    border-radius: 14px;
+    margin: 32px auto;
+    max-width: 620px;
+    padding: 24px;
+}
+
+.paquetes h3 {
+    margin: 0 0 8px;
+}
+
+.paquetes p {
+    margin: 8px 0 16px;
+}
+
+select {
+    background: #fff;
+    border: 1px solid #c8b7a7;
+    border-radius: 8px;
+    color: var(--color-texto);
+    font: inherit;
+    max-width: 100%;
+    padding: 10px 14px;
+}
+
+#mensaje {
+    color: var(--color-principal);
+    font-weight: 700;
+}
+
+.productos {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.tarjeta {
+    background: #fff;
+    border: 1px solid #eee3d9;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(52, 43, 39, 0.07);
+    overflow: hidden;
+}
+
+.tarjeta img {
+    display: block;
+    height: 190px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.informacion {
+    padding: 18px;
+}
+
+.informacion h3 {
+    color: var(--color-principal);
+    margin: 0 0 8px;
+}
+
+.informacion p {
+    margin: 0 0 16px;
+}
+
+.informacion label {
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.informacion input {
+    accent-color: var(--color-principal);
+}
+
+.especiales {
+    background: var(--color-suave);
+    max-width: none;
+    text-align: center;
+}
+
+.especiales-lista {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    margin: 24px auto 0;
+    max-width: 760px;
+}
+
+.especiales-lista > div {
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.especiales-lista h3,
+.especiales-lista p {
+    margin: 0;
+}
+
+.resumen {
+    text-align: center;
+}
+
+#seleccionados {
+    margin: 16px 0 8px;
+}
+
+#total {
+    color: var(--color-principal);
+    font-size: 1.5rem;
+}
+
+button {
+    background: var(--color-principal);
+    border: 0;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    padding: 12px 20px;
+}
+
+button:hover {
+    background: #5f2621;
+}
+
+footer {
+    background: #342b27;
+    color: #fff;
+    padding: 18px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 560px) {
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav {
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .presentacion {
+        padding: 56px 20px;
+    }
+
+    main,
+    .resumen {
+        padding: 36px 18px;
+    }
+}
